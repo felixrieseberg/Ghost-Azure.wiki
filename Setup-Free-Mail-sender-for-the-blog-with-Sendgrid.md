@@ -3,7 +3,7 @@ Go into portal.azure.com and search for Sendgrid
 
 ![1](https://i.imgur.com/npPAVqa.png)
 
-Click Add and then follow the instructions.
+Click Add and then follow the instructions. Choose the Free plan (25,000 emails should do you)
 
 To access your Sendgrid account after this, you need to use the Azure portal and click the Manage button.  
 (Ok you don't NEED to but it's much easier)  
